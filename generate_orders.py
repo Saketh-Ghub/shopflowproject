@@ -11,7 +11,7 @@ for i in range(50):
     product = random.choice(list(prices))
     country = random.choice(list(currency_of))
     order = {
-        "order_id":100+i,
+        "order_id": str(date.today()).replace("-", "") + "-" + str(100 + i),
         "order_date" : str(date.today()),
         "customer_id" :"C" + str(random.randint(100,999)),
         "country": country,
